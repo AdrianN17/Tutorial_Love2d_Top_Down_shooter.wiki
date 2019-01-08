@@ -1,5 +1,3 @@
-# Creación y animación de personaje
-
 Anteriormente habíamos creados las bases de nuestro juego, ahora nos toca crear a nuestro personaje y sus funcionalidades, para ello debemos definir como va a interactuar en nuestro juego.
 
 Nuestro personaje puede:
