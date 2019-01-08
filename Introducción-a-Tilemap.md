@@ -1,5 +1,5 @@
-# Introducción a Tilemap
 ## Que es tilemap?
+
 ![alt text](https://www.mapeditor.org/img/tiled-logo-white.png)
 
 Tilemap es una herramienta open source para generar niveles en mosaicos o tiles de manera sencilla, es posible maquetar un nivel completo y darle animaciones mediante la utilizacion de tileset ya generados, haciendo mas sencillo que hacerlo manualmente mediante la programación dentro del framework o libreria, pudiendo uno concertarse en darle funcionalidades a los objetos, como personajes o enemigos, entre otros.
