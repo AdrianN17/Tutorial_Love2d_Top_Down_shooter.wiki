@@ -1,5 +1,3 @@
-# Finalizando nuestro videojuego
-
 En las anteriores clases, hemos logrado crear un videojuego completo, con unas mecánicas divertidas y la capacidad de poder interactuar con nuestro entorno, ademas de sobrevivir a una horda infinita de zombies.
 
 Ahora, nos toca darle un mejor aspecto a nuestra pantalla de juego.
