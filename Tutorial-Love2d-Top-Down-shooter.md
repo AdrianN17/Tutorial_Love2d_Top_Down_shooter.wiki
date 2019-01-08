@@ -1,5 +1,3 @@
-#  Tutorial Love2d Top Down shooter
-
 En este taller mediante la utilización del lenguaje Lua se planea la creación de un juego de vista superior o Top Down
 
 ## Indice
