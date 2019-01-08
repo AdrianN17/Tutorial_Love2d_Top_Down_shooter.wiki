@@ -1,5 +1,3 @@
-# Introduccion a Love2D
-
 ## Que es Love2d
 
 ![alt text](https://pbs.twimg.com/profile_images/698939763353481216/pDuLHUDg_400x400.png)
