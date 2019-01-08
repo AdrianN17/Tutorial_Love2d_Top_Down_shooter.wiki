@@ -1,5 +1,3 @@
-# Introducción al lenguaje de programación Lua
-
 ## Que es Lua?
 ![alt text](https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Lua-logo-nolabel.svg/192px-Lua-logo-nolabel.svg.png)
 
