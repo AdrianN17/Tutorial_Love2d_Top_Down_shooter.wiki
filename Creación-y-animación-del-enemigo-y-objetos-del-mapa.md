@@ -1,5 +1,3 @@
-# Creación y animación del enemigo y objetos del mapa
-
 En la clase anterior, vimos lo que es la creación de nuestro jugador, sus estados y acciones, ademas de la animación con la cual este contaría, ahora para dar mayor interacción a nuestro jugador, nos toca dar vida a nuestro enemigo.
 
 ## El enemigo
